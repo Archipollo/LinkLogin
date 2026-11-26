@@ -349,7 +349,7 @@ class LinkLoginHooks {
 			return '';
 		}
 		$pages = LinkLogin::getPagesForUser( $user->getId(), $categories );
-		$title = [];
+		$titles = [];
 		foreach( $pages as $page ) {
 			$titles[] = str_replace( '_', ' ', $page->page_title );
 		}
